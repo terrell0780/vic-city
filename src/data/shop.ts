@@ -32,14 +32,6 @@ export const services = [
   { name: "Kids Cut", price: "$25", desc: "Patient, fast, and fresh cuts for the little homies." },
 ];
 
-export const galleryImages = [
-  { src: "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?cb_client=maps_sv.tactile&w=1200&h=800&pitch=1.60582&panoid=JXOF7uDAQ3-yILsD4WfGXQ&yaw=355.799", alt: "Vic City Barbers storefront on Johnson Street" },
-  { src: "https://cdn10.localdatacdn.com/bc/victoria/5799855/original/6CbZrgGcZS.jpg", alt: "Vic City Barbers photo" },
-  { src: "https://cdn8.localdatacdn.com/bc/victoria/5799855/original/k7h04oyZTi.jpg", alt: "Vic City Barbers photo" },
-  { src: "https://cdn8.localdatacdn.com/bc/victoria/5799855/original/spyfNIyGM0.jpg", alt: "Vic City Barbers photo" },
-  { src: "https://cdn3.localdatacdn.com/bc/victoria/5799855/original/ikLWv8FFPx.jpg", alt: "Vic City Barbers photo" },
-];
-
 export const reviews = [
   {
     name: "Jordan T.",
