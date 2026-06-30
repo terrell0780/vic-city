@@ -5,7 +5,7 @@ export default function Hero() {
   return (
     <section id="home" className="relative flex min-h-screen items-center overflow-hidden bg-zinc-950">
       <img
-        src="https://streetviewpixels-pa.googleapis.com/v1/thumbnail?cb_client=maps_sv.tactile&w=1200&h=800&pitch=1.60582&panoid=JXOF7uDAQ3-yILsD4WfGXQ&yaw=355.799"
+        src="https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=JXOF7uDAQ3-yILsD4WfGXQ&cb_client=maps_sv.tactile&w=900&h=600&pitch=1.6058199999999943&yaw=355.79932"
         alt="Vic City Barbers storefront on Johnson Street, Victoria BC"
         className="absolute inset-0 h-full w-full object-cover opacity-50"
       />
